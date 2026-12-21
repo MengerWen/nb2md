@@ -1,5 +1,7 @@
 # ipynb_to_md
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 ## English
 
 `ipynb_to_md` converts Jupyter Notebook files (`.ipynb`) into Markdown (`.md`) while preserving code, Markdown cells, text output, errors, images, HTML tables, JSON, LaTeX, raw cells, and attachments as much as possible.
